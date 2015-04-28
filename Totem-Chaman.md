@@ -1,0 +1,1 @@
+El totem lengua de fuego, cada q se lanza este totem empieza a disminuir progresivamente el poder de hechizo, despues de tirarlo la primera vez las otras veces disminuye, cuantas veces lo tires siempre disminuira.
